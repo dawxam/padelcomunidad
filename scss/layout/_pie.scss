@@ -3,7 +3,7 @@
 .pie {
   background-color: var(--color-superficie);
   border-top: var(--grosor-borde) solid var(--color-borde);
-  font-size: var(--paso--1);
+  font-size: var(--paso-1);
 }
 
 .pie__interior {
@@ -34,19 +34,20 @@
   margin: var(--espacio-0, 0);
   padding: var(--espacio-0, 0);
   list-style: none;
+}
 
-  a {
-    @include objetivo-tactil;
-    display: inline-flex;
-    align-items: center;
-    color: var(--color-texto);
-    text-decoration: none;
+.pie__enlace {
+  @include objetivo-tactil;
 
-    &:hover,
-    &:focus-visible {
-      text-decoration: underline;
-      text-underline-offset: var(--espacio-3xs, 0.25em);
-    }
+  display: inline-flex;
+  align-items: center;
+  color: var(--color-texto);
+  text-decoration: none;
+
+  &:hover,
+  &:focus-visible {
+    text-decoration: underline;
+    text-underline-offset: var(--espacio-3xs, 0.25em);
   }
 }
 

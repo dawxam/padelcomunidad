@@ -40,3 +40,5 @@ Aclaración docente: Falso, el navegador sólo interpreta CSS, por eso, es neces
 ## Preguntas para pensar
 
 1. Porque el em se calcula respecto al tamaño de fuente del navegador, no respecto a cambios locales en elementos hijos. Además es más consistente entre navegadores.
+
+2. Sí, puede ser un problema de usabilidad y accesibilidad por teclado ya que rompe el orden lógico de lectura y navegación.

@@ -1,3 +1,4 @@
+@use "sass:map";
 @use "../abstracts" as *;
 
 @layer layout {
@@ -7,5 +8,10 @@
     display: grid;
     grid-template-rows: auto 1fr auto;
     min-block-size: 100dvh;
+    padding-block-end: var(--altura-menu);
+
+    @media (min-width: map.get($breakpoints, "md")) {
+      padding-block-end: var(--espacio-0, 0);
+    }
   }
 }
