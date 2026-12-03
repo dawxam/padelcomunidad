@@ -277,6 +277,14 @@
   border: var(--grosor-borde, 1px) dashed var(--color-borde-control, var(--color-borde));
 }
 
+@layer layout {
+  .pagina {
+    --altura-menu: calc(2.75rem + var(--espacio-2xs) + var(--espacio-2xs));
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    min-block-size: 100dvh;
+  }
+}
 @layer components {
   .boton {
     min-block-size: 2.75rem;
