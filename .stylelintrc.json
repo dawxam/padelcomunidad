@@ -3,6 +3,10 @@
     "stylelint-config-standard-scss"
   ],
   "rules": {
+    "media-feature-name-disallowed-list": [
+      ["max-width"],
+      { "message": "Mobile-First: usa el mixin desde() y nunca max-width" }
+    ],
     "selector-max-specificity": "0,2,0",
     "selector-max-id": 0,
     "declaration-no-important": true,

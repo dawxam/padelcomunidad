@@ -20,11 +20,12 @@ Supongo que algún framework o librerías como bootstrap o uiverse. La principal
 ## A3
 
 1. Pasa por las carpetas tokens, base, components, layout y utilities.
+```scss
     --color-acento: light-dark(#001bcc, #99a8ff);
     @layer reset, tokens, base, layout, components, utilities;
-    ```
-Aclaración docente: También pasa por el HTML
 ```
+Aclaración docente: También pasa por el HTML
+
 
 2. Porque @import va a desaparecer de SaSS.
 
@@ -35,3 +36,7 @@ Aclaración docente: Falso, el navegador sólo interpreta CSS, por eso, es neces
 ## A4
 
 4. No, ya que creo que tiene más sentido que las incidencias estén junto al resto de enlaces del footer.
+
+## Preguntas para pensar
+
+1. Porque el em se calcula respecto al tamaño de fuente del navegador, no respecto a cambios locales en elementos hijos. Además es más consistente entre navegadores.
