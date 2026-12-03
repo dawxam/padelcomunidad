@@ -1,0 +1,11 @@
+@use "../abstracts" as *;
+
+.hueco {
+  display: grid;
+  gap: var(--espacio-m, 1.5rem);
+  margin-block: var(--espacio-l, 2rem);
+  padding: var(--espacio-l, 2rem);
+  background-color: var(--color-superficie-suave, var(--color-superficie));
+  color: var(--color-texto-suave, currentColor);
+  border: var(--grosor-borde, 1px) dashed var(--color-borde-control, var(--color-borde));
+}

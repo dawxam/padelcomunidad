@@ -1,0 +1,57 @@
+@use "../abstracts" as *;
+
+.pie {
+  background-color: var(--color-superficie);
+  border-top: var(--grosor-borde) solid var(--color-borde);
+  font-size: var(--paso--1);
+}
+
+.pie__interior {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--espacio-m);
+  padding-block: var(--espacio-l);
+}
+
+.pie__datos {
+  font-style: normal;
+  line-height: var(--interlineado-compacto, 1.4);
+
+  a {
+    color: var(--color-texto);
+    text-decoration: underline;
+    text-underline-offset: var(--espacio-3xs, 0.25em);
+  }
+}
+
+.pie__enlaces {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--espacio-m);
+  margin: var(--espacio-0, 0);
+  padding: var(--espacio-0, 0);
+  list-style: none;
+
+  a {
+    @include objetivo-tactil;
+    display: inline-flex;
+    align-items: center;
+    color: var(--color-texto);
+    text-decoration: none;
+
+    &:hover,
+    &:focus-visible {
+      text-decoration: underline;
+      text-underline-offset: var(--espacio-3xs, 0.25em);
+    }
+  }
+}
+
+.pie__nota {
+  flex-basis: 100%;
+  margin: var(--espacio-0, 0);
+  color: var(--color-texto-suave, currentColor);
+}

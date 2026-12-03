@@ -1,15 +1,17 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Incidencias · Pádel Comunidad de Propietarios La Marina</title>
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
-<header class="cabecera">
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
     <div class="cabecera__interior contenedor">
-      <a class="cabecera__marca" href="plantilla-tarea.html">Pádel Comunidad de Propietarios La Marina</a>
+      <a class="cabecera__marca" href="index.html">Pádel Comunidad de Propietarios La Marina</a>
       <nav class="menu" aria-label="Principal">
         <ul class="menu__lista">
           <li><a class="menu__enlace" href="index.html">Turnos</a></li>
@@ -20,58 +22,65 @@
     </div>
   </header>
 
-  <main id="contenido" class="contenedor"><br>
-    <form action="incidencias.html" method="get">
-      <div>
-        <fieldset>
-          <legend>Tipo de incidencia:</legend>
+  <main id="contenido" class="contenedor hueco incidencias">
+    <h1>Comunicar incidencia</h1>
 
-          <div>
-            <input type="radio" id="estado" name="drone" value="estado" checked />
-            <label for="estado">Estado de la pista</label>
-          </div>
+    <form class="formulario" action="incidencias.html" method="get">
+      <fieldset class="formulario__fieldset">
+        <legend class="formulario__leyenda">Tipo de incidencia</legend>
 
-          <div>
-            <input type="radio" id="iluminacion" name="drone" value="iluminacion" />
-            <label for="iluminacion">Iluminación o acceso</label>
-          </div>
+        <div class="formulario__opcion">
+          <input class="formulario__check" type="radio" id="estado" name="tipo" value="estado" checked>
+          <label class="formulario__etiqueta-opcion" for="estado">Estado de la pista</label>
+        </div>
 
-          <div>
-            <input type="radio" id="reserva" name="drone" value="reserva" />
-            <label for="reserva">Reserva o pago</label>
-          </div>
+        <div class="formulario__opcion">
+          <input class="formulario__check" type="radio" id="iluminacion" name="tipo" value="iluminacion">
+          <label class="formulario__etiqueta-opcion" for="iluminacion">Iluminación o acceso</label>
+        </div>
 
-          <div>
-            <input type="radio" id="convivencia" name="drone" value="convivencia" />
-            <label for="convivencia">Queja de convivencia</label>
-          </div>
-        </fieldset>
+        <div class="formulario__opcion">
+          <input class="formulario__check" type="radio" id="reserva" name="tipo" value="reserva">
+          <label class="formulario__etiqueta-opcion" for="reserva">Reserva o pago</label>
+        </div>
+
+        <div class="formulario__opcion">
+          <input class="formulario__check" type="radio" id="convivencia" name="tipo" value="convivencia">
+          <label class="formulario__etiqueta-opcion" for="convivencia">Queja de convivencia</label>
+        </div>
+      </fieldset>
+
+      <div class="formulario__grupo">
+        <label class="formulario__etiqueta" for="pista">Pista afectada</label>
+        <input class="formulario__campo" type="text" name="pista" id="pista" placeholder="Ej. Pista 1" required>
       </div>
 
-      <div>
-        <input type="text" name="pista" id="pista" placeholder="Indicala la pista afectada" required>
+      <div class="formulario__grupo">
+        <label class="formulario__etiqueta" for="fecha">Fecha de la incidencia</label>
+        <input class="formulario__campo" type="date" id="fecha" name="fecha" required>
       </div>
 
-      <div>
-        <label for="fecha">Selecciona la fecha</label>
-        <input type="date" id="fecha" name="fecha" required>
+      <div class="formulario__grupo">
+        <label class="formulario__etiqueta" for="descripcion">Descripción</label>
+        <textarea class="formulario__campo formulario__textarea" name="descripcion" id="descripcion" rows="4" placeholder="Describe la incidencia" required></textarea>
       </div>
 
-      <div>
-        <textarea name="descripcion" id="descripcion" placeholder="Describe la incidencia" required></textarea>
+      <div class="formulario__grupo">
+        <label class="formulario__etiqueta" for="email">Correo electrónico</label>
+        <input class="formulario__campo" type="email" id="email" name="email" placeholder="tu.correo@ejemplo.com" required>
       </div>
 
-      <div>
-        <input type="email" id="email" name="email" placeholder="Tu correo electrónico" required>
+      <div class="formulario__opcion formulario__opcion--privacidad">
+        <input class="formulario__check" type="checkbox" name="privacidad" id="privacidad" required>
+        <label class="formulario__etiqueta-opcion" for="privacidad">
+          Acepto la <a href="privacidad.html">política de privacidad</a>
+        </label>
       </div>
 
-      <div>
-        <input type="checkbox" name="privacidad" id="privacidad" required>
-        <label for="privacidad">Acepto la política de privacidad</label>
+      <div class="formulario__acciones">
+        <button class="boton" type="submit">Enviar incidencia</button>
+        <button class="boton boton--secundario" type="reset">Limpiar formulario</button>
       </div>
-
-      <button class="boton" type="submit">Enviar incidencia</button>
-      <button class="boton" type="reset">Limpiar formulario</button>
     </form>
   </main>
 
@@ -87,7 +96,7 @@
           <li><a href="aviso-legal.html">Aviso legal</a></li>
           <li><a href="privacidad.html">Privacidad</a></li>
           <li><a href="normas.html">Normas de uso</a></li>
-          <li><a href="incidencias.html">Incidencias</a></li>
+          <li><a href="incidencias.html" aria-current="page">Incidencias</a></li>
         </ul>
       </nav>
       <p class="pie__nota"><small>Proyecto académico ficticio · DIW 0615 · 2.º DAW</small></p>
