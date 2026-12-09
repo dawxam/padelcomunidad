@@ -149,6 +149,15 @@
       inline-size: min(100% - 2 * var(--espacio-xl), 75rem);
     }
   }
+  .tabla-contenedor {
+    max-inline-size: 100%;
+    min-inline-size: 0;
+    overflow-x: auto;
+  }
+  .tabla {
+    inline-size: 100%;
+    border-collapse: collapse;
+  }
 }
 @layer layout {
   .salto {
@@ -323,6 +332,10 @@
     }
   }
 }
+.desplazable {
+  overflow-x: auto;
+}
+
 @layer components {
   .boton {
     min-block-size: 2.75rem;

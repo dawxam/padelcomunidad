@@ -22,37 +22,39 @@
     </div>
   </header>
 
-  <main id="contenido" class="contenedor hueco">
-    <h1>Mis turnos</h1>
+  <div class="desplazable" role="region" aria-label="Tabla de mis reservas" tabindex="0">
+    <main id="contenido" class="contenedor hueco">
+      <h1>Mis turnos</h1>
 
-    <div class="tabla-contenedor">
-      <table class="tabla" width="100%" border="1">
-        <caption>Turnos reservados</caption>
-        <thead>
-          <tr>
-            <th scope="col">Fecha</th>
-            <th scope="col">Hora</th>
-            <th scope="col">Pista</th>
-            <th scope="col">Acción</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>28/11/2026</td>
-            <td>18:00–19:00</td>
-            <td>Pista 1</td>
-            <td><button type="button" class="boton boton--secundario">Cancelar</button></td>
-          </tr>
-          <tr>
-            <td>30/11/2026</td>
-            <td>19:30–20:30</td>
-            <td>Pista 2</td>
-            <td><button type="button" class="boton boton--secundario">Cancelar</button></td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-  </main>
+      <div class="tabla-contenedor">
+        <table class="tabla" width="100%" border="1">
+          <caption>Turnos reservados</caption>
+          <thead>
+            <tr>
+              <th scope="col">Fecha</th>
+              <th scope="col">Hora</th>
+              <th scope="col">Pista</th>
+              <th scope="col">Acción</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>28/11/2026</td>
+              <td>18:00–19:00</td>
+              <td>Pista 1</td>
+              <td><button type="button" class="boton boton--secundario">Cancelar</button></td>
+            </tr>
+            <tr>
+              <td>30/11/2026</td>
+              <td>19:30–20:30</td>
+              <td>Pista 2</td>
+              <td><button type="button" class="boton boton--secundario">Cancelar</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </div>
 
   <footer class="pie">
     <div class="pie__interior contenedor">

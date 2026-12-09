@@ -1,8 +1,3 @@
-// =============================================================
-// CONTENEDOR CENTRAL
-// Ancho fluido con un máximo y márgenes laterales que crecen con
-// el viewport. Sin anchos fijos en px.
-// =============================================================
 @use "../abstracts" as *;
 
 @layer layout {
@@ -13,5 +8,16 @@
     @include desde("lg") {
       inline-size: min(100% - 2 * var(--espacio-xl), 75rem);
     }
+  }
+
+  .tabla-contenedor {
+    max-inline-size: 100%;
+    min-inline-size: 0;
+    overflow-x: auto;
+  }
+
+  .tabla {
+    inline-size: 100%;
+    border-collapse: collapse;
   }
 }

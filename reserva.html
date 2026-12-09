@@ -22,52 +22,52 @@
     </div>
   </header>
 
-  <main id="contenido" class="contenedor hueco">
-    <h1>Elige tu horario</h1>
-    <form action="confirmacion.html" method="get" class="form-reserva">
-  <div class="campo">
-    <label for="fecha-reserva">Selecciona la fecha</label>
-    <input type="date" id="fecha-reserva" name="fecha" required>
-  </div>
+  <main id="contenido" class="contenedor reserva hueco">
+    <h1 class="reserva__titulo">Elige tu horario</h1>
+    <form action="confirmacion.html" method="get" class="form-reserva reserva__formulario">
+    <div class="campo">
+      <label for="fecha-reserva">Selecciona la fecha</label>
+      <input type="date" id="fecha-reserva" name="fecha" required>
+    </div>
 
-  <fieldset class="grupo-pistas">
-    <legend>Selecciona una pista</legend>
+    <fieldset class="grupo-pistas">
+      <legend>Selecciona una pista</legend>
 
-    <label class="opcion-pista">
-      <input type="radio" name="pista" value="pista-1" required>
-      <span>Pista 1 · Exterior</span>
-    </label>
+      <label class="opcion-pista">
+        <input type="radio" name="pista" value="pista-1" required>
+        <span>Pista 1 · Exterior</span>
+      </label>
 
-    <label class="opcion-pista">
-      <input type="radio" name="pista" value="pista-2">
-      <span>Pista 2 · Cubierta</span>
-    </label>
-  </fieldset>
+      <label class="opcion-pista">
+        <input type="radio" name="pista" value="pista-2">
+        <span>Pista 2 · Cubierta</span>
+      </label>
+    </fieldset>
 
-  <fieldset class="grupo-turnos">
-    <legend>Elige un turno (60 min)</legend>
+    <fieldset class="grupo-turnos">
+      <legend>Elige un turno (60 min)</legend>
 
-    <label class="turno">
-      <input type="radio" name="turno" value="09:00" required>
-      <span class="hora">09:00 - 10:00</span>
-      <span class="estado">Disponible</span>
-    </label>
+      <label class="turno">
+        <input type="radio" name="turno" value="09:00" required>
+        <span class="hora">09:00 - 10:00</span>
+        <span class="estado">Disponible</span>
+      </label>
 
-    <label class="turno">
-      <input type="radio" name="turno" value="10:00">
-      <span class="hora">10:00 - 11:00</span>
-      <span class="estado">Disponible</span>
-    </label>
+      <label class="turno">
+        <input type="radio" name="turno" value="10:00">
+        <span class="hora">10:00 - 11:00</span>
+        <span class="estado">Disponible</span>
+      </label>
 
-    <label class="turno">
-      <input type="radio" name="turno" value="12:00">
-      <span class="hora">12:00 - 13:00</span>
-      <span class="estado">Disponible</span>
-    </label>
-  </fieldset>
+      <label class="turno">
+        <input type="radio" name="turno" value="12:00">
+        <span class="hora">12:00 - 13:00</span>
+        <span class="estado">Disponible</span>
+      </label>
+    </fieldset>
 
-  <button type="submit" class="boton">Continuar</button>
-</form>
+    <button type="submit" class="boton">Continuar</button>
+  </form>
   </main>
 
   <footer class="pie">
