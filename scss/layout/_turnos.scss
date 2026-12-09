@@ -1,0 +1,13 @@
+@use "../abstracts" as *;
+
+@layer layout {
+  .turnos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr));
+    gap: var(--espacio-m, 1rem);
+  }
+
+  .turnos__item {
+    min-inline-size: 0;
+  }
+}

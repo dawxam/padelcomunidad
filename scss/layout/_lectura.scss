@@ -1,0 +1,50 @@
+@use "sass:map";
+@use "../abstracts" as *;
+
+@layer layout {
+  .lectura {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--espacio-l, 1.5rem);
+
+    @include desde("lg") {
+      grid-template-columns: 16rem minmax(0, 1fr);
+      align-items: start;
+    }
+
+    @include desde("xl") {
+      grid-template-columns: 19rem minmax(0, 1fr);
+      gap: var(--espacio-xl, 2rem);
+    }
+  }
+
+  .lectura__titulo {
+    grid-column: 1 / -1;
+    margin-block: var(--espacio-0, 0);
+  }
+
+  .lectura__indice {
+    order: 1;
+    min-inline-size: 0;
+
+    @include desde("lg") {
+      position: sticky;
+      inset-block-start: var(--espacio-l, 1.5rem);
+      align-self: start;
+      grid-column: 1;
+      grid-row: 2;
+      order: 0;
+    }
+  }
+
+  .lectura__cuerpo {
+    order: 2;
+    min-inline-size: 0;
+
+    @include desde("lg") {
+      grid-column: 2;
+      grid-row: 2;
+      order: 0;
+    }
+  }
+}

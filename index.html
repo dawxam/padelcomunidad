@@ -22,6 +22,12 @@
     </div>
   </header>
 
+  <!-- min(100%, 14rem) usa 14rem mientras quepa y se reduce al 100%
+  del contenedor si hay poco espacio. Si pusieras solo 14rem y
+  el usuario subiera el texto al 200 %, 14rem crecería al doble
+  y podría desbordar o causar scroll horizontal en columnas o
+  pantallas estrechas.-->
+
   <main id="contenido" class="contenedor hueco">
     <h1>Reservas Disponibles</h1>
     <table class="tabla" border="1">
