@@ -1,0 +1,43 @@
+@use "../abstracts" as *;
+
+@layer layout {
+  .reserva {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--espacio-l, 1.5rem);
+
+    @include desde("lg") {
+      grid-template-columns: minmax(0, 2fr) minmax(18rem, 1fr);
+      align-items: start;
+    }
+  }
+
+  .reserva__titulo {
+    grid-column: 1 / -1;
+    margin-block: 0;
+  }
+
+  .reserva__resumen {
+    order: 1;
+
+    @include desde("lg") {
+      position: sticky;
+      inset-block-start: var(--espacio-l, 1.5rem);
+      align-self: start;
+      grid-column: 2;
+      grid-row: 2;
+      order: 0;
+    }
+  }
+
+  .reserva__formulario {
+    order: 2;
+    min-inline-size: 0;
+
+    @include desde("lg") {
+      grid-column: 1;
+      grid-row: 2;
+      order: 0;
+    }
+  }
+}

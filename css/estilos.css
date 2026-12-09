@@ -332,6 +332,47 @@
     }
   }
 }
+@layer layout {
+  .reserva {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--espacio-l, 1.5rem);
+  }
+  @media (min-width: 64em) {
+    .reserva {
+      grid-template-columns: minmax(0, 2fr) minmax(18rem, 1fr);
+      align-items: start;
+    }
+  }
+  .reserva__titulo {
+    grid-column: 1/-1;
+    margin-block: 0;
+  }
+  .reserva__resumen {
+    order: 1;
+  }
+  @media (min-width: 64em) {
+    .reserva__resumen {
+      position: sticky;
+      inset-block-start: var(--espacio-l, 1.5rem);
+      align-self: start;
+      grid-column: 2;
+      grid-row: 2;
+      order: 0;
+    }
+  }
+  .reserva__formulario {
+    order: 2;
+    min-inline-size: 0;
+  }
+  @media (min-width: 64em) {
+    .reserva__formulario {
+      grid-column: 1;
+      grid-row: 2;
+      order: 0;
+    }
+  }
+}
 .desplazable {
   overflow-x: auto;
 }
