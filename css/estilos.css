@@ -254,60 +254,56 @@
     }
   }
 }
-.pie {
-  background-color: var(--color-superficie);
-  border-top: var(--grosor-borde) solid var(--color-borde);
-  font-size: var(--paso-1);
+@layer layout {
+  .pie {
+    background-color: var(--color-superficie);
+    border-block-start: var(--grosor-borde) solid var(--color-borde);
+    font-size: var(--paso-1);
+  }
+  .pie__interior {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: var(--espacio-s, 0.75rem);
+    padding-block: var(--espacio-m, 1rem);
+  }
+  .pie__datos {
+    font-style: normal;
+    line-height: var(--interlineado-compacto, 1.4);
+  }
+  .pie__datos a {
+    color: var(--color-texto);
+    text-decoration: underline;
+    text-underline-offset: var(--espacio-3xs, 0.25em);
+  }
+  .pie__enlaces {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--espacio-s, 0.75rem);
+    margin: var(--espacio-0, 0);
+    padding: var(--espacio-0, 0);
+    list-style: none;
+  }
+  .pie__enlace {
+    min-block-size: 2.75rem;
+    min-inline-size: 2.75rem;
+    display: inline-flex;
+    align-items: center;
+    color: var(--color-texto);
+    text-decoration: none;
+  }
+  .pie__enlace:hover, .pie__enlace:focus-visible {
+    text-decoration: underline;
+    text-underline-offset: var(--espacio-3xs, 0.25em);
+  }
+  .pie__nota {
+    flex-basis: 100%;
+    margin: var(--espacio-0, 0);
+    color: var(--color-texto-suave, currentColor);
+  }
 }
-
-.pie__interior {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: var(--espacio-m);
-  padding-block: var(--espacio-l);
-}
-
-.pie__datos {
-  font-style: normal;
-  line-height: var(--interlineado-compacto, 1.4);
-}
-.pie__datos a {
-  color: var(--color-texto);
-  text-decoration: underline;
-  text-underline-offset: var(--espacio-3xs, 0.25em);
-}
-
-.pie__enlaces {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: var(--espacio-m);
-  margin: var(--espacio-0, 0);
-  padding: var(--espacio-0, 0);
-  list-style: none;
-}
-
-.pie__enlace {
-  min-block-size: 2.75rem;
-  min-inline-size: 2.75rem;
-  display: inline-flex;
-  align-items: center;
-  color: var(--color-texto);
-  text-decoration: none;
-}
-.pie__enlace:hover, .pie__enlace:focus-visible {
-  text-decoration: underline;
-  text-underline-offset: var(--espacio-3xs, 0.25em);
-}
-
-.pie__nota {
-  flex-basis: 100%;
-  margin: var(--espacio-0, 0);
-  color: var(--color-texto-suave, currentColor);
-}
-
 .hueco {
   display: grid;
   gap: var(--espacio-m, 1.5rem);

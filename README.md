@@ -56,3 +56,18 @@ docs/                  Ficha de caso, decisiones de diseño, registro de licenci
 ## Commits
 
 Un commit al final de cada sesión: `S01: tokens de color del caso 07`.
+
+## Mediciones de `<main>`
+
+Porcentajes medidos en consola sobre el ancho o el área ocupada por `<main>` en cada *viewport* (con la captura correspondiente en `docs/medidas/`):
+
+| Página | Viewport | Porcentaje | Captura |
+| :--- | :--- | :--- | :--- |
+| Turnos | `390 × 844` | `41.3 %` | [turnos-390.png](docs/medidas/turnos-390.png) |
+| Turnos | `768 × 1024` | `60.4 %` | [turnos-768.png](docs/medidas/turnos-768.png) |
+| Turnos | `1440 × 900` | `50.3 %` | [turnos-1440.png](docs/medidas/turnos-1440.png) |
+| Confirmar reserva | `390 × 844` | `73.5 %` | [confirmar-reserva-390.png](docs/medidas/confirmar-reserva-390.png) |
+| Confirmar reserva | `768 × 1024` | `58.5 %` | [confirmar-reserva-768.png](docs/medidas/confirmar-reserva-768.png) |
+| Confirmar reserva | `1440 × 900` | `62.6 %` | [confirmar-reserva-1440.png](docs/medidas/confirmar-reserva-1440.png) |
+
+> **Nota sobre la barra inferior fija a 390 px:** El script de medición calcula el rectángulo completo de `<main>` dentro del *viewport* (`390 × 844`), sin descontar la barra de navegación fija inferior (`--altura-menu`, unos `56 px` de alto). Si se resta la franja tapada por esa barra (`390 × 56 px`), el área realmente visible de `<main>` a `390 px` baja aproximadamente **6–7 puntos porcentuales** (pasando de `41.3 %` a alrededor de **`35.3 %`**).
