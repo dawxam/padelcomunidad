@@ -71,3 +71,32 @@ Porcentajes medidos en consola sobre el ancho o el área ocupada por `<main>` en
 | Confirmar reserva | `1440 × 900` | `62.6 %` | [confirmar-reserva-1440.png](docs/medidas/confirmar-reserva-1440.png) |
 
 > **Nota sobre la barra inferior fija a 390 px:** El script de medición calcula el rectángulo completo de `<main>` dentro del *viewport* (`390 × 844`), sin descontar la barra de navegación fija inferior (`--altura-menu`, unos `56 px` de alto). Si se resta la franja tapada por esa barra (`390 × 56 px`), el área realmente visible de `<main>` a `390 px` baja aproximadamente **6–7 puntos porcentuales** (pasando de `41.3 %` a alrededor de **`35.3 %`**).
+
+## Conflictos de cascada
+
+### 1. Orden del formulario en escritorio
+
+En `layout`, las dos reglas de `.reserva__formulario` tienen especificidad (0,1,0).
+Desde `lg` también se aplica la segunda. Por aparecer después, su `order: 0`
+sustituye a `order: 2` y la rejilla sitúa el formulario a la izquierda.
+
+### 2. Aviso de invitados
+
+| Selector | Desglose | Total |
+| --- | --- | --- |
+| `.reserva__formulario:has([name="invitados"][value="0"]:checked) .aviso` | Formulario (0,1,0) + nombre (0,1,0) + valor (0,1,0) + estado (0,1,0) + aviso (0,1,0) | (0,5,0) |
+| `.reserva__formulario:has(:where([name="invitados"][value="0"]:checked)) .aviso` | Formulario (0,1,0) + argumento de `:has()` dentro de `:where()` (0,0,0) + aviso (0,1,0) | (0,2,0) |
+
+`:has()` toma el peso de su argumento más específico. Stylelint rechaza el primer
+selector porque supera el límite (0,2,0).
+
+Al mover el segundo selector a `layout`, con Ninguno seguía viendo el aviso.
+En `_capas.scss`, `components` va después de `layout`. Por eso `.aviso` (0,1,0)
+impone `display: grid` antes de comparar especificidades. Con ambas reglas en
+`components`, gana el selector más específico y el aviso se oculta.
+
+Al adelantar el bucle, con dos invitados aparecía el aviso sin importe.
+`.reserva__formulario:has(:where([name="invitados"][value="2"]:checked)) .aviso__total--2`
+y `.reserva__formulario .aviso__total` empatan en capa (`components`) y peso
+(0,2,0). Gana la última declaración. El bucle debe ir al final para que
+`display: inline` prevalezca sobre `display: none`.
