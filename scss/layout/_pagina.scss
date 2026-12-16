@@ -6,6 +6,10 @@
     --altura-menu: calc(2.75rem + var(--espacio-2xs) + var(--espacio-2xs));
 
     display: grid;
+
+    // Con 1fr el mínimo automático de la tabla ensancha la página.
+    // Al permitir 0, el desplazamiento queda dentro de .desplazable.
+    grid-template-columns: minmax(0, 1fr);
     grid-template-rows: auto 1fr auto;
     min-block-size: 100dvh;
     padding-block-end: var(--altura-menu);
