@@ -34,7 +34,19 @@
     background-color: var(--color-superficie);
     cursor: pointer;
 
-    // TODO: .turno__control, .turno__hora, .turno__estado
-    // TODO: estados seleccionado, ocupado y foco
+    &:has(:checked) {
+      border-color: var(--color-acento);
+      background-color: var(--color-acento-tenue);
+      font-weight: 700;
+    }
+
+    &:has(:disabled) {
+      border-style: dashed;
+      cursor: not-allowed;
+    }
+
+    &:has(:focus-visible) {
+      @include foco-visible;
+    }
   }
 }

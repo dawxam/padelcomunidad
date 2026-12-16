@@ -1,0 +1,17 @@
+@use "../abstracts" as *;
+
+@layer base {
+  :focus-visible {
+    @include foco-visible;
+
+    scroll-margin-block-end: calc(var(--altura-menu, 0px) + var(--espacio-s));
+  }
+
+  :disabled {
+    cursor: not-allowed;
+  }
+
+  :user-invalid {
+    border-color: var(--color-error);
+  }
+}

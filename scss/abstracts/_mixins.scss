@@ -19,7 +19,7 @@
 
 // Anillo de foco único para todo el proyecto (contraste ≥ 3:1 en ambos temas)
 @mixin foco-visible {
-  outline: 3px solid var(--color-foco);
+  outline: 3px solid var(--color-acento);
   outline-offset: 2px;
 }
 

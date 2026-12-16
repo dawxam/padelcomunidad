@@ -26,11 +26,11 @@
     <h1>Comunicar incidencia</h1>
 
     <form class="formulario" action="incidencias.html" method="get">
-      <fieldset class="formulario__fieldset">
+      <fieldset class="formulario__fieldset campo">
         <legend class="formulario__leyenda">Tipo de incidencia</legend>
 
         <div class="formulario__opcion">
-          <input class="formulario__check" type="radio" id="estado" name="tipo" value="estado" checked>
+          <input class="formulario__check" type="radio" id="estado" name="tipo" value="estado" required>
           <label class="formulario__etiqueta-opcion" for="estado">Estado de la pista</label>
         </div>
 
@@ -48,33 +48,41 @@
           <input class="formulario__check" type="radio" id="convivencia" name="tipo" value="convivencia">
           <label class="formulario__etiqueta-opcion" for="convivencia">Queja de convivencia</label>
         </div>
+        <p class="campo__error">⚠ Elige el tipo de incidencia.</p>
       </fieldset>
 
-      <div class="formulario__grupo">
+      <div class="campo">
         <label class="formulario__etiqueta" for="pista">Pista afectada</label>
         <input class="formulario__campo" type="text" name="pista" id="pista" placeholder="Ej. Pista 1" required>
+        <p class="campo__error">⚠ Indica la pista afectada.</p>
       </div>
 
-      <div class="formulario__grupo">
+      <div class="campo">
         <label class="formulario__etiqueta" for="fecha">Fecha de la incidencia</label>
         <input class="formulario__campo" type="date" id="fecha" name="fecha" required>
+        <p class="campo__error">⚠ Elige la fecha de la incidencia.</p>
       </div>
 
-      <div class="formulario__grupo">
+      <div class="campo">
         <label class="formulario__etiqueta" for="descripcion">Descripción</label>
         <textarea class="formulario__campo formulario__textarea" name="descripcion" id="descripcion" rows="4" placeholder="Describe la incidencia" required></textarea>
+        <p class="campo__error">⚠ Describe la incidencia.</p>
       </div>
 
-      <div class="formulario__grupo">
+      <div class="campo">
         <label class="formulario__etiqueta" for="email">Correo electrónico (opcional)</label>
         <input class="formulario__campo" type="email" id="email" name="email" placeholder="tu.correo@ejemplo.com">
+        <p class="campo__error">⚠ Escribe una dirección válida o deja el campo vacío.</p>
       </div>
 
-      <div class="formulario__opcion formulario__opcion--privacidad">
-        <input class="formulario__check" type="checkbox" name="privacidad" id="privacidad" required>
-        <label class="formulario__etiqueta-opcion" for="privacidad">
-          Acepto la <a href="privacidad.html#sec-incidencias">política de privacidad</a>
-        </label>
+      <div class="campo">
+        <div class="formulario__opcion formulario__opcion--privacidad">
+          <input class="formulario__check" type="checkbox" name="privacidad" id="privacidad" required>
+          <label class="formulario__etiqueta-opcion" for="privacidad">
+            Acepto la <a href="privacidad.html#sec-incidencias">política de privacidad</a>
+          </label>
+        </div>
+        <p class="campo__error">⚠ Acepta la política de privacidad para enviar la incidencia.</p>
       </div>
 
       <div class="formulario__acciones">

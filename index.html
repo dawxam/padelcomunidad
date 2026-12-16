@@ -61,7 +61,14 @@
         </tr>
       </tbody>
     </table>
-    <a href="reserva.html" class="boton">Reservar</a>
+    <form class="formulario" action="reserva.html" method="get">
+      <div class="campo">
+        <label for="fecha">Fecha</label>
+        <input id="fecha" name="fecha" type="date" required>
+        <p class="campo__error">⚠ Elige una fecha para ver los turnos.</p>
+      </div>
+      <button class="boton" type="submit">Continuar</button>
+    </form>
   </main>
 
   <footer class="pie">
