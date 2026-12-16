@@ -1,0 +1,35 @@
+@use "../abstracts" as *;
+
+@layer components {
+  .aviso {
+    display: grid;
+    gap: var(--espacio-2xs);
+    padding: var(--espacio-s);
+    background-color: var(--color-acento-tenue);
+    color: var(--color-acento);
+  }
+
+  .aviso__total {
+    font-weight: 700;
+  }
+}
+
+// El @for genera cuatro reglas CSS, una por valor marcado y su importe.
+// Con un máximo de dos, pondría 2 y quitaría los radios y outputs 3 y 4.
+$invitados-max: 4;
+
+@layer components {
+  .reserva__formulario:has(:where([name="invitados"][value="0"]:checked)) .aviso {
+    display: none;
+  }
+
+  .reserva__formulario .aviso__total {
+    display: none;
+  }
+
+  @for $n from 1 through $invitados-max {
+    .reserva__formulario:has(:where([name="invitados"][value="#{$n}"]:checked)) .aviso__total--#{$n} {
+      display: inline;
+    }
+  }
+}

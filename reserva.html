@@ -74,6 +74,26 @@
         <p class="campo__error">⚠ Elige un turno disponible.</p>
       </fieldset>
 
+      <fieldset class="invitados">
+        <legend>Invitados (1,00 € por persona)</legend>
+        <label class="invitados__opcion"><input type="radio" name="invitados" id="invitados-0" value="0" checked> Ninguno</label>
+        <label class="invitados__opcion"><input type="radio" name="invitados" id="invitados-1" value="1"> 1</label>
+        <label class="invitados__opcion"><input type="radio" name="invitados" id="invitados-2" value="2"> 2</label>
+        <label class="invitados__opcion"><input type="radio" name="invitados" id="invitados-3" value="3"> 3</label>
+        <label class="invitados__opcion"><input type="radio" name="invitados" id="invitados-4" value="4"> 4</label>
+      </fieldset>
+
+      <section class="aviso">
+        <h2>Pago de invitados</h2>
+        <p>Envía un Bizum al 619 154 426 antes de jugar. Indica el número de reserva y el nombre del propietario.</p>
+        <p class="aviso__importe">Importe:
+          <output class="aviso__total aviso__total--1" for="invitados-1">1,00 €</output>
+          <output class="aviso__total aviso__total--2" for="invitados-2">2,00 €</output>
+          <output class="aviso__total aviso__total--3" for="invitados-3">3,00 €</output>
+          <output class="aviso__total aviso__total--4" for="invitados-4">4,00 €</output>
+        </p>
+      </section>
+
       <div class="campo">
         <label><input type="checkbox" name="normas" required> Acepto las <a href="normas.html">normas de uso</a>.</label>
         <p class="campo__error">⚠ Acepta las normas para confirmar la reserva.</p>
