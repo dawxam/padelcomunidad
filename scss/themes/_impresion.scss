@@ -1,0 +1,53 @@
+@use "../abstracts" as *;
+
+@page {
+  size: a4;
+  margin: 15mm;
+}
+
+@layer impresion {
+  @media print {
+    :root {
+      color-scheme: light;
+
+      @each $nombre, $valor in $impresion {
+        --color-#{$nombre}: #{$valor};
+      }
+    }
+
+    .pagina {
+      display: block;
+      min-block-size: auto;
+      padding-block-end: 0;
+    }
+
+    .salto,
+    .menu,
+    .tema,
+    .pie__enlaces,
+    .boton {
+      display: none;
+    }
+
+    .cabecera,
+    .pie {
+      background: none;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    // Solo cuentan el elemento y el pseudoelemento (0,0,2).
+    a:where([href]:not([href^="#"], [href^="mailto:"], .cabecera__marca))::after {
+      content: " (" attr(href) ")";
+      overflow-wrap: anywhere;
+    }
+
+    dl,
+    table,
+    .aviso {
+      break-inside: avoid;
+    }
+  }
+}
