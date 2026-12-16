@@ -65,3 +65,29 @@
 ### Alternativa descartada: menú desplegable ("hamburguesa") en móvil frente a la barra inferior
 * **Alternativa descartada:** Ocultar la navegación principal en un menú hamburguesa desplegable en móvil.
 * **Motivo:** Un menú desplegable oculta las secciones clave detrás de un paso adicional, reduce la visibilidad de las rutas principales y aumenta el esfuerzo de interacción en una sola mano. La barra inferior fija mantiene las opciones visibles y accesibles con un toque, reservando el espacio vertical central para el contenido.
+
+## Hojas alternativas
+
+### Tema de pantalla
+
+Los componentes consumen los mismos tokens en ambos temas. Al cambiar
+`color-scheme`, cada `light-dark()` elige el valor adecuado. Así se mantienen
+los pares de contraste verificados por Sass sin duplicar reglas de componentes.
+
+Si marco Oscuro en Turnos y abro Mis turnos, vuelvo a Sistema. Cada página
+carga un grupo nuevo de radios y el portal carece de almacenamiento de
+preferencias. Esto afecta a la heurística de Nielsen de consistencia y
+estándares, porque se espera que la apariencia se mantenga al navegar.
+Sistema respeta la preferencia del dispositivo y sigue sus cambios automáticos.
+
+### Justificante en papel
+
+El papel A4 tiene márgenes de 15 mm. La hoja de impresión sustituye los
+colores por negro sobre blanco, elimina los fondos de cabecera y pie y
+suprime la rejilla y el espacio reservado al menú móvil. Así el pie queda
+junto al contenido. Oculto el salto, la navegación, el selector, los enlaces
+del pie y los botones porque en papel no se pueden activar.
+
+Conservo la información de la reserva y el contacto de la comunidad.
+Añado la dirección de los enlaces de contenido, salvo anclas internas y
+correos ya escritos. Evito dividir listas de datos, tablas y avisos entre hojas.

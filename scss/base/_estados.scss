@@ -1,6 +1,8 @@
 @use "../abstracts" as *;
 
 @layer base {
+  // Chrome enfoca por separado el día, el mes y el año.
+  input:where([type="date"]):focus-within,
   :focus-visible {
     @include foco-visible;
 

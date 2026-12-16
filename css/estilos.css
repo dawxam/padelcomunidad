@@ -137,6 +137,7 @@
   }
 }
 @layer base {
+  input:where([type=date]):focus-within,
   :focus-visible {
     outline: 3px solid var(--color-acento);
     outline-offset: 2px;
@@ -534,7 +535,6 @@
     white-space: nowrap;
   }
   .guia__tipo {
-    font-size: var(--tam);
     line-height: var(--interlineado-titulo);
   }
   .guia__fila {
@@ -543,29 +543,54 @@
     gap: var(--espacio-s);
     align-items: center;
   }
-  .guia-cabecera {
-    display: flex;
-    flex-wrap: wrap;
-    gap: var(--espacio-s);
-    align-items: center;
-    justify-content: space-between;
-    padding-block: var(--espacio-s);
-    border-block-end: 1px solid var(--color-borde);
-  }
   .muestra {
     display: block;
     inline-size: 3rem;
     block-size: 3rem;
     border: 1px solid var(--color-borde);
     border-radius: var(--radio-control);
-    background-color: var(--muestra);
   }
   .barra {
     display: block;
-    inline-size: var(--ancho);
     block-size: var(--espacio-s);
     border-radius: var(--radio-control);
     background-color: var(--color-acento);
+  }
+  .muestra--texto {
+    background-color: var(--color-texto);
+  }
+  .muestra--acento {
+    background-color: var(--color-acento);
+  }
+  .guia__tipo--menos-1 {
+    font-size: var(--paso-menos-1);
+  }
+  .guia__tipo--0 {
+    font-size: var(--paso-0);
+  }
+  .guia__tipo--1 {
+    font-size: var(--paso-1);
+  }
+  .guia__tipo--2 {
+    font-size: var(--paso-2);
+  }
+  .guia__tipo--3 {
+    font-size: var(--paso-3);
+  }
+  .guia__tipo--4 {
+    font-size: var(--paso-4);
+  }
+  .guia__tipo--5 {
+    font-size: var(--paso-5);
+  }
+  .barra--2xs {
+    inline-size: var(--espacio-2xs);
+  }
+  .barra--s {
+    inline-size: var(--espacio-s);
+  }
+  .barra--m {
+    inline-size: var(--espacio-m);
   }
 }
 @layer components {

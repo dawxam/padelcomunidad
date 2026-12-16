@@ -104,3 +104,23 @@ Al adelantar el bucle, con dos invitados aparecía el aviso sin importe.
 y `.reserva__formulario .aviso__total` empatan en capa (`components`) y peso
 (0,2,0). Gana la última declaración. El bucle debe ir al final para que
 `display: inline` prevalezca sobre `display: none`.
+
+### 3. Impresión con el tema oscuro
+
+En `tokens`, `:where(:root:has([name="tema"][value="oscuro"]:checked))`
+(0,0,0) aplica `color-scheme: dark`. Al imprimir entra en juego `:root`
+(0,1,0) de `impresion`. Esta capa aparece después de `tokens` y de `components`,
+por lo que gana antes de comparar el peso de los selectores. Fija el esquema
+claro y sustituye los colores de pantalla por negro y blanco. Al volver a
+pantalla, la regla de impresión deja de aplicarse y se conserva la selección.
+
+## Estilos en línea
+
+En Mis turnos, `style="--ocupacion: 75%"` comunica un dato de la reserva
+(tres de cuatro plazas). Es el único uso de `style` en el HTML. El componente
+dibuja la barra y usa un 0 % si falta el dato. El texto sigue disponible.
+
+Con `style="width: 75%; background: …"` se estrecharía también la caja del
+texto y habría que repetir la presentación en cada fila. Esas declaraciones
+en línea ganarían a las reglas normales de los temas y dificultarían adaptar
+el diseño para el papel.

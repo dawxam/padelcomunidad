@@ -2,9 +2,6 @@
 // COMPONENTE · GUÍA DE ESTILO VIVA
 // Solo lo usa guia.html. Pinta muestras de color, la escala
 // tipográfica y el espaciado a partir de los propios tokens.
-// La muestra recibe su valor por una Custom Property en línea:
-//   <span class="muestra" style="--muestra: var(--color-acento)"></span>
-// Es el ÚNICO uso legítimo de style="" en el proyecto (RA2 · CE b).
 // =============================================================
 @use "../abstracts" as *;
 
@@ -42,7 +39,6 @@
     }
 
     &__tipo {
-      font-size: var(--tam);
       line-height: var(--interlineado-titulo);
     }
 
@@ -54,30 +50,36 @@
     }
   }
 
-  .guia-cabecera {
-    display: flex;
-    flex-wrap: wrap;
-    gap: var(--espacio-s);
-    align-items: center;
-    justify-content: space-between;
-    padding-block: var(--espacio-s);
-    border-block-end: 1px solid var(--color-borde);
-  }
-
   .muestra {
     display: block;
     inline-size: 3rem;
     block-size: 3rem;
     border: 1px solid var(--color-borde);
     border-radius: var(--radio-control);
-    background-color: var(--muestra);
   }
 
   .barra {
     display: block;
-    inline-size: var(--ancho);
     block-size: var(--espacio-s);
     border-radius: var(--radio-control);
     background-color: var(--color-acento);
+  }
+
+  @each $color in texto, acento {
+    .muestra--#{$color} {
+      background-color: var(--color-#{$color});
+    }
+  }
+
+  @each $paso in menos-1, 0, 1, 2, 3, 4, 5 {
+    .guia__tipo--#{$paso} {
+      font-size: var(--paso-#{$paso});
+    }
+  }
+
+  @each $espacio in "2xs", "s", "m" {
+    .barra--#{$espacio} {
+      inline-size: var(--espacio-#{$espacio});
+    }
   }
 }
