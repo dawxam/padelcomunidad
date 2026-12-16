@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>[Nombre de la página] · Pádel Comunidad de Propietarios La Marina</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="pagina">
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="cabecera__interior contenedor">
+      <a class="cabecera__marca" href="index">Pádel Comunidad de Propietarios La Marina</a>
+      <nav class="menu" aria-label="Principal">
+        <ul class="menu__lista">
+          <li><a class="menu__enlace" href="index.html">Turnos</a></li>
+          <li><a class="menu__enlace" href="mis-turnos.html">Mis turnos</a></li>
+          <li><a class="menu__enlace" href="normas.html">Normas</a></li>
+        </ul>
+      </nav>
+      <fieldset class="tema">
+        <legend class="tema__titulo">Tema</legend>
+        <label class="tema__opcion"><input type="radio" name="tema" value="sistema" checked> Sistema</label>
+        <label class="tema__opcion"><input type="radio" name="tema" value="claro"> Claro</label>
+        <label class="tema__opcion"><input type="radio" name="tema" value="oscuro"> Oscuro</label>
+      </fieldset>
+    </div>
+  </header>
+
+  <main id="contenido" class="contenedor hueco lectura">
+    <h1 class="lectura__titulo">Título de la página</h1>
+    <nav class="lectura__indice" aria-label="Índice">
+      <a href="#apartado">Apartado</a>
+    </nav>
+    <div class="lectura__cuerpo">
+      <section>
+        <h2 id="apartado">Apartado</h2>
+        <p>Contenido de la sección.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <div class="pie__interior contenedor">
+      <address class="pie__datos">
+        Comunidad de Propietarios La Marina · CIF M-00000001<br>
+        Calle La Marina, 67<br>
+        <a href="mailto:la.marina@gmail.com">la.marina@gmail.com</a>
+      </address>
+      <nav aria-label="Legal">
+        <ul class="pie__enlaces">
+          <li><a href="aviso-legal.html">Aviso legal</a></li>
+          <li><a href="privacidad.html">Privacidad</a></li>
+          <li><a href="normas.html">Normas de uso</a></li>
+          <li><a href="incidencias.html">Incidencias</a></li>
+        </ul>
+      </nav>
+      <p class="pie__nota"><small>Proyecto académico ficticio · DIW 0615 · 2.º DAW</small></p>
+    </div>
+  </footer>
+</body>
+</html>

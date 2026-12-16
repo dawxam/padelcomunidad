@@ -63,14 +63,18 @@ Porcentajes medidos en consola sobre el ancho o el área ocupada por `<main>` en
 
 | Página | Viewport | Porcentaje | Captura |
 | :--- | :--- | :--- | :--- |
-| Turnos | `390 × 844` | `41.3 %` | [turnos-390.png](docs/medidas/turnos-390.png) |
+| Turnos | `390 × 844` | `50,6 %` | [turnos-390.png](docs/medidas/turnos-390.png) |
 | Turnos | `768 × 1024` | `60.4 %` | [turnos-768.png](docs/medidas/turnos-768.png) |
 | Turnos | `1440 × 900` | `50.3 %` | [turnos-1440.png](docs/medidas/turnos-1440.png) |
-| Confirmar reserva | `390 × 844` | `73.5 %` | [confirmar-reserva-390.png](docs/medidas/confirmar-reserva-390.png) |
-| Confirmar reserva | `768 × 1024` | `58.5 %` | [confirmar-reserva-768.png](docs/medidas/confirmar-reserva-768.png) |
-| Confirmar reserva | `1440 × 900` | `62.6 %` | [confirmar-reserva-1440.png](docs/medidas/confirmar-reserva-1440.png) |
+| Confirmar reserva | `390 × 844` | `71,1 %` | [reserva-390.png](docs/medidas/reserva-390.png) |
+| Confirmar reserva | `768 × 1024` | `58.5 %` | [reserva-768.png](docs/medidas/reserva-768.png) |
+| Confirmar reserva | `1440 × 900` | `62.6 %` | [reserva-1440.png](docs/medidas/reserva-1440.png) |
 
-> **Nota sobre la barra inferior fija a 390 px:** El script de medición calcula el rectángulo completo de `<main>` dentro del *viewport* (`390 × 844`), sin descontar la barra de navegación fija inferior (`--altura-menu`, unos `56 px` de alto). Si se resta la franja tapada por esa barra (`390 × 56 px`), el área realmente visible de `<main>` a `390 px` baja aproximadamente **6–7 puntos porcentuales** (pasando de `41.3 %` a alrededor de **`35.3 %`**).
+A 390 × 844, con el selector de tema, medí el área de la intersección del
+rectángulo de `main` con la ventana y la dividí por el área de la ventana.
+El ancho fue de 358 px y las alturas visibles fueron 465,5 px en Turnos y
+654,1 px en Confirmar reserva. La medida incluye el área bajo el menú fijo.
+Las demás resoluciones conservan las mediciones de la fase 3.
 
 ## Conflictos de cascada
 

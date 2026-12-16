@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO Fase 1: nombre de la comunidad de tu ficha de caso -->
-  <title>Guía de estilo · Pádel Las Palmeras</title>
+  <title>Guía de estilo · Pádel La Marina</title>
   <link rel="stylesheet" href="css/estilos.css">
 </head>
-<body>
+<body class="pagina">
   <!--
     GUÍA DE ESTILO VIVA
     Esta página se pinta con tus propios tokens: si cambias un valor en
@@ -16,16 +16,23 @@
     Ruta A (Figma): debe coincidir con tus Variables y componentes.
     Ruta B (VS Code): es tu lienzo de diseño.
   -->
-  <header class="guia-cabecera contenedor">
-    <p><strong>Pádel Las Palmeras</strong> · Guía de estilo</p>
-
-    <!-- Selector de tema sin JavaScript: lo lee :root:has() en tokens/_index.scss -->
-    <fieldset class="selector-tema">
-      <legend>Tema</legend>
-      <label><input type="radio" name="tema" value="sistema" checked> Sistema</label>
-      <label><input type="radio" name="tema" value="claro"> Claro</label>
-      <label><input type="radio" name="tema" value="oscuro"> Oscuro</label>
-    </fieldset>
+  <header class="cabecera">
+    <div class="cabecera__interior contenedor">
+      <a class="cabecera__marca" href="index">Pádel Comunidad de Propietarios La Marina</a>
+      <nav class="menu" aria-label="Principal">
+        <ul class="menu__lista">
+          <li><a class="menu__enlace" href="index.html">Turnos</a></li>
+          <li><a class="menu__enlace" href="mis-turnos.html">Mis turnos</a></li>
+          <li><a class="menu__enlace" href="normas.html">Normas</a></li>
+        </ul>
+      </nav>
+      <fieldset class="tema">
+        <legend class="tema__titulo">Tema</legend>
+        <label class="tema__opcion"><input type="radio" name="tema" value="sistema" checked> Sistema</label>
+        <label class="tema__opcion"><input type="radio" name="tema" value="claro"> Claro</label>
+        <label class="tema__opcion"><input type="radio" name="tema" value="oscuro"> Oscuro</label>
+      </fieldset>
+    </div>
   </header>
 
   <main class="guia contenedor">

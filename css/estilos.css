@@ -566,18 +566,6 @@
     border-radius: var(--radio-control);
     background-color: var(--color-acento);
   }
-  .selector-tema {
-    display: flex;
-    gap: var(--espacio-s);
-    align-items: center;
-    border: 0;
-    padding: 0;
-  }
-  .selector-tema legend {
-    float: inline-start;
-    margin-inline-end: var(--espacio-2xs);
-    font-weight: 700;
-  }
 }
 @layer components {
   .formulario {
@@ -721,6 +709,42 @@
   }
   .reserva__formulario:has(:where([name=invitados][value="4"]:checked)) .aviso__total--4 {
     display: inline;
+  }
+}
+@layer components {
+  .tema {
+    display: flex;
+    gap: var(--espacio-2xs);
+    min-inline-size: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+  .tema__titulo {
+    position: absolute;
+    clip-path: inset(50%);
+    overflow: hidden;
+  }
+  .tema__opcion {
+    min-block-size: 2.75rem;
+    min-inline-size: 2.75rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--espacio-3xs);
+    padding-inline: var(--espacio-2xs);
+    border: 1px solid var(--color-borde-control);
+    border-radius: var(--radio-control);
+    cursor: pointer;
+    font-size: var(--paso-menos-1);
+  }
+  .tema__opcion:has(:checked) {
+    background-color: var(--color-acento);
+    color: var(--color-sobre-acento);
+  }
+  .tema__opcion:has(:focus-visible) {
+    outline: 3px solid var(--color-acento);
+    outline-offset: 2px;
   }
 }
 @layer utilities {
